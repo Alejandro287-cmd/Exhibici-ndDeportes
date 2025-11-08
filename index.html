@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exhibición de Deportes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #e0f7fa, #ffffff);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #0288d1;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 2em;
+      letter-spacing: 1px;
+    }
+    section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background-color: #f5f5f5;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card h2 {
+      background-color: #0288d1;
+      color: white;
+      margin: 0;
+      padding: 10px;
+    }
+    .card p {
+      padding: 15px;
+      font-size: 1em;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #0288d1;
+      color: white;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Exhibición de Deportes
+  </header>
+
+  <section>
+
+    <div class="card">
+      <img src="img/futbol.jpg" alt="Fútbol">
+      <h2>Fútbol</h2>
+      <p>El fútbol es un deporte de equipo en el que dos conjuntos de once jugadores intentan introducir una pelota en la portería contraria usando principalmente los pies.</p>
+    </div>
+
+    <div class="card">
+      <img src="img/Basketball.jpeg" alt="Baloncesto">
+      <h2>Basketball</h2>
+      <p>El baloncesto es un deporte que enfrenta a dos equipos de cinco jugadores que buscan encestar el balón en el aro del equipo contrario para sumar puntos.</p>
+    </div>
+
+    <div class="card">
+      <img src="img/Futbol Americano.jpg" alt="Fútbol Americano">
+      <h2>Fútbol Americano</h2>
+      <p>El fútbol americano es un deporte de contacto donde dos equipos intentan avanzar con el balón hacia la zona de anotación rival para conseguir puntos.</p>
+    </div>
+
+    <div class="card">
+      <img src="img/Tennis.jpg" alt="Tenis">
+      <h2>Tenis</h2>
+      <p>El tenis es un deporte en el que dos jugadores (o parejas) golpean una pelota con raquetas, intentando que bote en el campo contrario sin ser devuelta.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 Exhibición de Deportes | Creado por Alejandro
+  </footer>
+
+</body>
+</html>
